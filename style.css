@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101820;
+    color: white;
+}
+
+header {
+    background: #003366;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    color: #00ff99;
+    margin-bottom: 10px;
+}
+
+.container {
+    width: 95%;
+    max-width: 1400px;
+    margin: 25px auto;
+}
+
+.card {
+    background: #1c2938;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+}
+
+.card h2 {
+    color: #00ff99;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid #555;
+    background: white;
+    color: black;
+}
+
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 5px;
+}
+
+.add-btn {
+    background: #00cc88;
+    color: black;
+}
+
+.voice-btn {
+    background: #008cff;
+    color: white;
+}
+
+.stop-btn {
+    background: #ff4444;
+    color: white;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    color: black;
+    background: white;
+    min-width: 950px;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+th {
+    background: #00cc88;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+.action-btn {
+    font-size: 12px;
+    padding: 8px;
+}
+
+.arrival {
+    background: #008cff;
+    color: white;
+}
+
+.departure {
+    background: #00aa66;
+    color: white;
+}
+
+.platform-btn {
+    background: #e6a700;
+    color: black;
+}
+
+.cancelled {
+    background: #ff4444;
+    color: white;
+}
+
+.delete-btn {
+    background: #cc2222;
+    color: white;
+}
+
+#announcementText {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #00ff99;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #003366;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 20px;
+    }
+
+    .container {
+        width: 96%;
+    }
+
+    .card {
+        padding: 15px;
+    }
+}

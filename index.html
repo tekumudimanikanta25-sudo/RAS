@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Railway Announcement System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>SMART RAILWAY ANNOUNCEMENT SYSTEM</h1>
+        <p>Railway Station Management Dashboard</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Train Entry -->
+
+        <section class="card">
+
+            <h2>Add Train Details</h2>
+
+            <form id="trainForm">
+
+                <div class="form-group">
+                    <label>Train Number</label>
+                    <input type="text" id="trainNo"
+                        placeholder="Enter train number" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Train Name</label>
+                    <input type="text" id="trainName"
+                        placeholder="Enter train name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Arrival Time</label>
+                    <input type="time" id="arrivalTime" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Departure Time</label>
+                    <input type="time" id="departureTime" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Platform</label>
+
+                    <select id="platform" required>
+                        <option value="">Select Platform</option>
+                        <option value="1">Platform 1</option>
+                        <option value="2">Platform 2</option>
+                        <option value="3">Platform 3</option>
+                        <option value="4">Platform 4</option>
+                        <option value="5">Platform 5</option>
+                        <option value="6">Platform 6</option>
+                        <option value="7">Platform 7</option>
+                        <option value="8">Platform 8</option>
+                        <option value="9">Platform 9</option>
+                        <option value="10">Platform 10</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="add-btn">
+                    + Add Train
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- Language Selection -->
+
+        <section class="card">
+
+            <h2>Announcement Settings</h2>
+
+            <label>Select Language</label>
+
+            <select id="language">
+                <option value="en-IN">English</option>
+                <option value="te-IN">Telugu</option>
+                <option value="hi-IN">Hindi</option>
+                <option value="ta-IN">Tamil</option>
+                <option value="kn-IN">Kannada</option>
+                <option value="ml-IN">Malayalam</option>
+                <option value="bn-IN">Bengali</option>
+                <option value="mr-IN">Marathi</option>
+                <option value="gu-IN">Gujarati</option>
+                <option value="ur-IN">Urdu</option>
+            </select>
+
+            <button id="testVoice" class="voice-btn">
+                🔊 Test Voice
+            </button>
+
+            <button id="stopVoice" class="stop-btn">
+                ⏹ Stop Announcement
+            </button>
+
+        </section>
+
+
+        <!-- Search -->
+
+        <section class="card">
+
+            <h2>Search Trains</h2>
+
+            <input type="text" id="searchTrain"
+                placeholder="Search train number or name">
+
+        </section>
+
+
+        <!-- Train Dashboard -->
+
+        <section class="card">
+
+            <h2>Train Information Dashboard</h2>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Train No</th>
+                            <th>Train Name</th>
+                            <th>Arrival</th>
+                            <th>Departure</th>
+                            <th>Platform</th>
+                            <th>Status</th>
+                            <th>Announcement</th>
+                            <th>Delete</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="trainList"></tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Announcement Display -->
+
+        <section class="card">
+
+            <h2>Latest Announcement</h2>
+
+            <p id="announcementText">
+                No announcement yet.
+            </p>
+
+        </section>
+        
+
+        <button id="playSong">▶ Play Ambika Song</button>
+        <button id="stopSong">⏹ Stop Song</button>
+
+        <video id="devotionalSong" style="display:none">
+            <source src="./ambika.mp4" type="video/mp4">
+        </video>
+
+<script src="script.js" defer></script>
+
+
+
+
+    </main>
+
+
+    <footer>
+        <p>Smart Railway Announcement System</p>
+    </footer>
+
+</video>
+</body>
+</html>
