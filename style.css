@@ -11,7 +11,7 @@ body {
 }
 
 header {
-    background: #003366;
+    background:#003366;
     text-align: center;
     padding: 25px;
 }
@@ -51,16 +51,16 @@ label {
 input, select {
     width: 100%;
     padding: 12px;
-    border-radius: 5px;
+    border-radius: 15px;
     border: 1px solid #555;
     background: white;
-    color: black;
+    color:black;
 }
 
 button {
-    padding: 12px 18px;
+    padding: 10px ;
     border: none;
-    border-radius: 5px;
+    border-radius: 30px;
     cursor: pointer;
     font-weight: bold;
     margin: 5px;
@@ -72,7 +72,7 @@ button {
 }
 
 .voice-btn {
-    background: #008cff;
+    background:blue;
     color: white;
 }
 
